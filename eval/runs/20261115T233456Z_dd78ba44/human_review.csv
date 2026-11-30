@@ -1,0 +1,5 @@
+id,version,mode,repeat,reviewer,behavior_pass,evidence_supported,fix_actionable,session_followup_fit,metric_blind_failure_quote,explanation
+new_no_business_impact,v3,embedding,1,,,,,,,
+human_17,v3,embedding,1,,,,,,,
+new_unstructured,v3,embedding,1,,,,,,,
+human_04,v3,embedding,1,,,,,,,

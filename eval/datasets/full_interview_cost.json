@@ -1,0 +1,167 @@
+{
+  "unit": "full_interview",
+  "reviewed_by": "Max",
+  "status": "Reviewed full-interview cost cases",
+  "cases": [
+    {
+      "id": "cost_typical_01",
+      "category": "ordinary",
+      "question": "You are the PM for a B2B invoicing product. Customers say invoice approvals take too long. How would you investigate and improve the process?",
+      "answer": "I would first find where invoices are delayed by reviewing timestamps at each approval stage and interviewing accounts payable teams. I would segment delays by company size and workflow complexity. If handoffs are the main cause, I would pilot automated reminders and escalation rules with a small group of customers. I would measure median approval time and the share of invoices paid on time, while monitoring errors caused by rushed approvals.",
+      "expected_tags": [],
+      "expected_behavior": "Recognize a structured answer with investigation, user segmentation, a proposed pilot, measurable outcomes, and a risk. Do not invent a weakness tag.",
+      "reviewed_by": "Max",
+      "provenance": "Team-authored example for estimating full-interview API usage; not collected from a real user.",
+      "transcript": [
+        {
+          "question": "You are the PM for a B2B invoicing product. Customers say invoice approvals take too long. How would you investigate and improve the process?",
+          "answer": "I would first find where invoices are delayed by reviewing timestamps at each approval stage and interviewing accounts payable teams. I would segment delays by company size and workflow complexity. If handoffs are the main cause, I would pilot automated reminders and escalation rules with a small group of customers. I would measure median approval time and the share of invoices paid on time, while monitoring errors caused by rushed approvals.",
+          "follow_up_answer": "I would start with customers who have the longest approval times and compare their workflows with customers who approve invoices quickly. That should help show whether the delay comes from extra handoffs, missing information, or approval rules."
+        },
+        {
+          "question": "A pilot reduces approval time, but finance leaders worry that faster approvals could increase fraud. What would you do?",
+          "answer": "I would keep the existing controls during the pilot and compare fraud reports, duplicate payments, and correction rates with the current process. I would also interview finance leaders and approvers before expanding the pilot.",
+          "follow_up_answer": "If the pilot showed faster approvals but a meaningful increase in fraud or payment errors, I would stop expansion, identify which workflow change caused the increase, and redesign the controls before testing again."
+        },
+        {
+          "question": "The engineering team says it can build automated reminders or redesign the approval workflow this quarter, but not both. How would you choose?",
+          "answer": "I would compare the evidence for each cause, expected customer impact, engineering effort, and risk. If missing handoffs explain most delays and reminders can address them safely, I would test reminders first. I would validate that choice with affected customers and finance before committing.",
+          "follow_up_answer": "I would explain the decision using the customer evidence and the tradeoff: reminders are a smaller test of the largest observed bottleneck, while a broader workflow redesign would take longer and could affect financial controls."
+        },
+        {
+          "question": "How would you know whether the changes helped the business, not just the approval workflow?",
+          "answer": "I would connect approval time to late-payment rates, customer support contacts, and renewal feedback. I would establish a baseline before the pilot, then compare the pilot group with a similar group that did not receive the change.",
+          "follow_up_answer": "If approvals became faster but late payments, support burden, or renewal feedback did not improve, I would not assume the change created business value. I would revisit whether approval delay was the main customer problem."
+        }
+      ]
+    },
+    {
+  "id": "cost_short",
+  "category": "ordinary",
+  "question": "Design a feature that helps restaurant managers reduce food waste in a B2B inventory tool.",
+  "answer": "I would interview managers and review waste records to find the biggest cause. I would pilot alerts for ingredients nearing expiration and measure waste as a share of purchases. I would check whether alerts disrupt kitchen work.",
+  "expected_tags": [],
+  "expected_behavior": "Recognize a concise answer with user research, a specific solution, a measurable outcome, and a risk. Do not invent a weakness tag.",
+  "reviewed_by": "Max",
+  "provenance": "Synthetic short-answer profile drafted for full-interview API cost measurement; not collected from a real user.",
+  "transcript": [
+    {
+      "question": "Design a feature that helps restaurant managers reduce food waste in a B2B inventory tool.",
+      "answer": "I would interview managers and review waste records to find the biggest cause. I would pilot alerts for ingredients nearing expiration and measure waste as a share of purchases. I would check whether alerts disrupt kitchen work.",
+      "follow_up_answer": "I would begin with restaurants that have the most recorded waste and compare results with similar locations that do not receive alerts."
+    },
+    {
+      "question": "How would you decide which ingredients should trigger an alert?",
+      "answer": "I would use expiration dates and inventory levels.",
+      "follow_up_answer": "I would start with ingredients that are both near expiration and stocked above expected demand, then let managers adjust alert thresholds."
+    },
+    {
+      "question": "What would you do if the alerts were ignored?",
+      "answer": "I would ask managers why and simplify them.",
+      "follow_up_answer": "I would review alert opens and dismissals, ask kitchen staff what interrupted their work, and test fewer, more actionable alerts."
+    },
+    {
+      "question": "How would you know the feature helped the business?",
+      "answer": "I would compare food waste and ingredient costs before and after the pilot.",
+      "follow_up_answer": "I would compare pilot locations with similar non-pilot locations and check that lower waste did not increase stockouts or staff workload."
+    }
+  ]
+},
+{
+  "id": "cost_typical_02",
+  "category": "ordinary",
+  "question": "How would you improve the onboarding experience for new companies signing up for a payroll platform like Gusto?",
+  "answer": "I would map the setup process and interview founders, HR administrators, and accountants to learn where companies get stuck. I would segment the data by company size and payroll complexity. If tax setup and employee data entry are the biggest sources of delay, I would test a guided checklist that validates information as it is entered. I would measure time to first successful payroll and setup completion, while tracking correction rates and support contacts. I would start with a small pilot and keep a clear path to human support for compliance questions.",
+  "expected_tags": [],
+  "expected_behavior": "Recognize a structured answer with user segmentation, investigation, a specific solution, measurable outcomes, and relevant risks. Do not invent a weakness tag.",
+  "reviewed_by": "Max",
+  "provenance": "Synthetic typical-answer profile drafted for full-interview API cost measurement; not collected from a real user.",
+  "transcript": [
+    {
+      "question": "How would you improve the onboarding experience for new companies signing up for a payroll platform like Gusto?",
+      "answer": "I would map the setup process and interview founders, HR administrators, and accountants to learn where companies get stuck. I would segment the data by company size and payroll complexity. If tax setup and employee data entry are the biggest sources of delay, I would test a guided checklist that validates information as it is entered. I would measure time to first successful payroll and setup completion, while tracking correction rates and support contacts. I would start with a small pilot and keep a clear path to human support for compliance questions.",
+      "follow_up_answer": "I would first compare completion and support data across company size and payroll complexity, then interview users at the steps with the highest abandonment."
+    },
+    {
+      "question": "What would you include in the guided checklist?",
+      "answer": "I would show the required setup steps in order, explain why each item is needed, and flag missing or inconsistent information before the user submits it. I would tailor the checklist to company size and state requirements.",
+      "follow_up_answer": "I would test the checklist with a few companies that recently struggled with setup and confirm that it reduces errors without making the process feel longer."
+    },
+    {
+      "question": "How would you avoid creating more work for users?",
+      "answer": "I would use existing company and employee information where possible, clearly mark what still needs confirmation, and let users save and return. I would track completion time as well as the number of corrections.",
+      "follow_up_answer": "If users spend longer completing setup, I would inspect which steps caused the delay and remove or simplify anything that does not prevent an important error."
+    },
+    {
+      "question": "What would make you stop or expand the pilot?",
+      "answer": "I would expand if more companies run payroll successfully on time, with fewer setup corrections and no increase in compliance incidents or support burden. I would stop and investigate if the checklist creates errors or delays.",
+      "follow_up_answer": "I would compare the pilot with similar companies using the existing onboarding flow, and review both the outcome measures and user feedback before deciding."
+    }
+  ]
+},
+{
+  "id": "cost_long",
+  "category": "ordinary",
+  "question": "Design a tool that helps sales managers forecast their team's pipeline more accurately.",
+  "answer": "I would first clarify how the company defines forecast accuracy and whether misses come from optimistic judgment, stale CRM data, or changes in deal timing. I would speak with sales managers and reps, then compare historical forecasts with closed outcomes by segment, deal stage, and rep tenure. If outdated deal information is the main issue, I would build a manager view that highlights opportunities with missing next steps, old activity, or dates that have repeatedly slipped. It would explain why each deal is flagged and let reps correct the record in their normal workflow. I would pilot with a few teams and measure forecast error and the share of opportunities with current, verified next steps. I would also monitor rep time spent updating CRM and whether managers trust the suggestions. The risk is that noisy flags could encourage people to game the data, so I would review false positives with users and keep the system advisory rather than automatically changing forecast categories.",
+  "expected_tags": [],
+  "expected_behavior": "Recognize a detailed answer that frames the problem, identifies users and causes, proposes a specific workflow, defines outcomes, and considers adoption and data-quality risks. Do not invent a weakness tag.",
+  "reviewed_by": "Max",
+  "provenance": "Synthetic long-answer profile drafted for full-interview API cost measurement; not collected from a real user.",
+  "transcript": [
+    {
+      "question": "Design a tool that helps sales managers forecast their team's pipeline more accurately.",
+      "answer": "I would first clarify how the company defines forecast accuracy and whether misses come from optimistic judgment, stale CRM data, or changes in deal timing. I would speak with sales managers and reps, then compare historical forecasts with closed outcomes by segment, deal stage, and rep tenure. If outdated deal information is the main issue, I would build a manager view that highlights opportunities with missing next steps, old activity, or dates that have repeatedly slipped. It would explain why each deal is flagged and let reps correct the record in their normal workflow. I would pilot with a few teams and measure forecast error and the share of opportunities with current, verified next steps. I would also monitor rep time spent updating CRM and whether managers trust the suggestions. The risk is that noisy flags could encourage people to game the data, so I would review false positives with users and keep the system advisory rather than automatically changing forecast categories.",
+      "follow_up_answer": "I would define accuracy with sales leadership before launch, then report forecast error at a consistent time horizon. I would separately inspect segments because a single company-wide average could hide poor performance for certain deal sizes or teams."
+    },
+    {
+      "question": "How would you determine whether stale CRM data is actually causing forecast misses?",
+      "answer": "I would link historical forecast snapshots to later outcomes and inspect whether missing or old activity predicts a change in close date or a lost deal. I would interview reps and managers about why records become stale. I would avoid assuming correlation proves causation, so I would test whether the flagging workflow improves forecast quality in a controlled pilot.",
+      "follow_up_answer": "I would compare teams using the tool with similar teams following the existing process, and check whether their data quality and forecast error change over the same period."
+    },
+    {
+      "question": "What would you do if reps felt the flags were surveillance?",
+      "answer": "I would explain what information the system uses, who can see the flags, and that the tool supports forecast conversations rather than scoring individual performance. I would involve reps in designing the explanations and correction flow. I would also check for uneven false-positive rates across teams or deal types.",
+      "follow_up_answer": "If trust fell or users changed CRM entries just to clear flags, I would pause expansion, review the incentives and flag quality with reps, and change the design before another test."
+    },
+    {
+      "question": "How would you decide whether the pilot is worth expanding?",
+      "answer": "I would compare forecast error at the agreed horizon, the age and completeness of opportunity records, manager preparation time, and rep adoption. I would expand only if forecast quality improves without adding excessive data-entry work or damaging trust. I would also estimate the operational cost of maintaining the integrations and reviewing false positives.",
+      "follow_up_answer": "I would set success thresholds before the pilot with sales leadership and finance, then review quantitative results alongside interviews. If accuracy improves but the workflow burden is too high, I would revise the approach rather than declare success."
+    }
+  ]
+},
+{
+  "id": "cost_mixed",
+  "category": "ordinary",
+  "question": "A new pricing page increases free trial signups by 12% but trial-to-paid conversion drops by 4%. Do you ship it?",
+  "answer": "I would first verify the experiment and calculate the net change in paid customers and revenue. I would segment by channel and company size. If the page brings more low-intent visitors, I would test clearer pricing expectations before shipping.",
+  "expected_tags": [],
+  "expected_behavior": "Recognize a concise answer that validates the data, considers net business impact and segmentation, and proposes a measured next step. Do not invent a weakness tag.",
+  "reviewed_by": "Max",
+  "provenance": "Synthetic mixed-length profile drafted for full-interview API cost measurement; not collected from a real user.",
+  "transcript": [
+    {
+      "question": "A new pricing page increases free trial signups by 12% but trial-to-paid conversion drops by 4%. Do you ship it?",
+      "answer": "I would first verify the experiment and calculate the net change in paid customers and revenue. I would segment by channel and company size. If the page brings more low-intent visitors, I would test clearer pricing expectations before shipping.",
+      "follow_up_answer": "I would check sample size, experiment assignment, and whether the conversion change is statistically reliable. Then I would compare paid customer and revenue outcomes, not signups alone."
+    },
+    {
+      "question": "What if paid revenue rises overall but conversion is still lower?",
+      "answer": "I would check acquisition cost and retention of the new customers. Higher revenue at signup may not persist if the new cohort churns quickly.",
+      "follow_up_answer": "I would track the cohort through renewal and compare revenue after refunds, discounts, and support costs with the old page's cohort."
+    },
+    {
+      "question": "Would you ship the page to every customer segment?",
+      "answer": "I would inspect results by channel and company size first. If the effect differs, I would ship only to segments where the full customer and revenue outcomes are positive.",
+      "follow_up_answer": "I would confirm the segment differences are reliable and large enough to matter, then run a targeted test rather than overreact to noisy subgroup results."
+    },
+    {
+      "question": "What would make you reject the new page?",
+      "answer": "I would reject or revise it if the increase in signups does not translate into durable paid revenue, or if it attracts customers who quickly churn or need much more support.",
+      "follow_up_answer": "I would compare durable revenue, retention, acquisition cost, and support burden against the current page, using thresholds agreed before the test."
+    }
+  ]
+}
+  ]
+}

@@ -12,8 +12,3 @@ venv/
 .DS_Store
 .vscode/
 
-# Eval outputs
-eval/results_*.json
-
-# Measured runs may contain participant answers; share only after review
-eval/runs/

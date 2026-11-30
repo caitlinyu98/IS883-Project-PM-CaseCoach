@@ -1,0 +1,268 @@
+[
+  {
+    "mode": "tool",
+    "version": "v3",
+    "repeat": 1,
+    "all": {
+      "n": 30,
+      "tp": 17,
+      "fp": 14,
+      "fn": 9,
+      "recall": 0.6538461538461539,
+      "precision": 0.5483870967741935,
+      "f1": 0.5964912280701754,
+      "exact_set_accuracy": 0.4666666666666667,
+      "completion": 0.9666666666666667,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_business_impact": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "empty_or_too_short": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_user_segmentation": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 3
+        },
+        "no_success_metric": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "off_topic": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 2
+        },
+        "no_clear_problem_framing": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "vague_solution": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "model_only": {
+      "n": 27,
+      "tp": 14,
+      "fp": 14,
+      "fn": 9,
+      "recall": 0.6086956521739131,
+      "precision": 0.5,
+      "f1": 0.5490196078431373,
+      "exact_set_accuracy": 0.4074074074074074,
+      "completion": 0.9629629629629629,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_business_impact": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "no_user_segmentation": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 3
+        },
+        "no_success_metric": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1
+        },
+        "off_topic": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 2
+        },
+        "empty_or_too_short": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_clear_problem_framing": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "vague_solution": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "embedding",
+    "version": "v3",
+    "repeat": 1,
+    "all": {
+      "n": 30,
+      "tp": 16,
+      "fp": 16,
+      "fn": 10,
+      "recall": 0.6153846153846154,
+      "precision": 0.5,
+      "f1": 0.5517241379310345,
+      "exact_set_accuracy": 0.5,
+      "completion": 1.0,
+      "clean_false_positive_rate": 0.7142857142857143,
+      "per_tag": {
+        "no_success_metric": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "no_user_segmentation": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 4
+        },
+        "no_business_impact": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 0
+        },
+        "off_topic": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0
+        },
+        "empty_or_too_short": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 1
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "vague_solution": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "no_clear_problem_framing": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      }
+    },
+    "model_only": {
+      "n": 27,
+      "tp": 13,
+      "fp": 16,
+      "fn": 10,
+      "recall": 0.5652173913043478,
+      "precision": 0.4482758620689655,
+      "f1": 0.5,
+      "exact_set_accuracy": 0.4444444444444444,
+      "completion": 1.0,
+      "clean_false_positive_rate": 0.7142857142857143,
+      "per_tag": {
+        "no_success_metric": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1
+        },
+        "no_user_segmentation": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 4
+        },
+        "no_business_impact": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 0
+        },
+        "off_topic": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 1
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "vague_solution": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "no_clear_problem_framing": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "empty_or_too_short": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    }
+  }
+]

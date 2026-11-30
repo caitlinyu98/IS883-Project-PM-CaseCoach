@@ -1,0 +1,181 @@
+[
+  {
+    "mode": "tool",
+    "version": "v3",
+    "repeat": 1,
+    "all": {
+      "n": 5,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.0,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_success_metric": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    },
+    "model_only": {
+      "n": 5,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.0,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_success_metric": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "tool",
+    "version": "v3",
+    "repeat": 2,
+    "all": {
+      "n": 5,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.0,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        }
+      }
+    },
+    "model_only": {
+      "n": 5,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.0,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "tool",
+    "version": "v3",
+    "repeat": 3,
+    "all": {
+      "n": 5,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.2,
+      "completion": 1.0,
+      "clean_false_positive_rate": 0.8,
+      "per_tag": {
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    },
+    "model_only": {
+      "n": 5,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0,
+      "recall": null,
+      "precision": 0.0,
+      "f1": 0.0,
+      "exact_set_accuracy": 0.2,
+      "completion": 1.0,
+      "clean_false_positive_rate": 0.8,
+      "per_tag": {
+        "no_user_segmentation": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "no_tradeoffs_or_risks": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    }
+  }
+]
