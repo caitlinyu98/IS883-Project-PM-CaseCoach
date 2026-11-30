@@ -1,0 +1,75 @@
+[
+  {
+    "mode": "embedding",
+    "version": "v3",
+    "repeat": 1,
+    "all": {
+      "n": 4,
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "recall": 0.5,
+      "precision": 0.3333333333333333,
+      "f1": 0.4,
+      "exact_set_accuracy": 0.25,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_business_impact": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "no_success_metric": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    },
+    "model_only": {
+      "n": 4,
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "recall": 0.5,
+      "precision": 0.3333333333333333,
+      "f1": 0.4,
+      "exact_set_accuracy": 0.25,
+      "completion": 1.0,
+      "clean_false_positive_rate": 1.0,
+      "per_tag": {
+        "no_business_impact": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "no_prioritization_rationale": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "unstructured": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "no_success_metric": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0
+        }
+      }
+    }
+  }
+]

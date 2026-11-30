@@ -1,0 +1,3 @@
+version,mode,repeat,n,tp,fp,fn,recall,precision,f1,exact_set_accuracy,completion,clean_false_positive_rate,input_tokens,candidate_tokens,thought_tokens,calls_without_usage
+v3,tool,1,1,0,1,0,,0.0,0.0,0.0,1.0,1.0,1806,399,0,3
+v3,tool,2,1,0,1,0,,0.0,0.0,0.0,1.0,1.0,1809,404,0,0

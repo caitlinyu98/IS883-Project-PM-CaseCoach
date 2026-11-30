@@ -1,0 +1,3 @@
+id,version,mode,repeat,reviewer,behavior_pass,evidence_supported,fix_actionable,session_followup_fit,metric_blind_failure_quote,explanation
+human_07,v3,tool,1,,,,,,,
+human_07,v3,tool,2,,,,,,,
